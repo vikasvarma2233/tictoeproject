@@ -10,10 +10,12 @@
     width: 100%;
     background-color: #a6acec;
     display: flex;
+    flex-direction: row;
     justify-content: center;
     align-items: center;
     gap: 3rem;
     cursor: pointer;
+    
 }
 
 h1{
@@ -54,4 +56,19 @@ h1{
 #ans{
     margin-left: 10rem;
     font-size: 4rem;
+}
+
+
+@media  screen and (max-width:600px) {
+    
+    #main{
+      display: flex;
+      flex-direction: column;
+    }
+
+    #ans{
+        margin-top: -2rem;
+        margin-left: 1.5rem;
+        font-size: 2rem;
+    }
 }
